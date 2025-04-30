@@ -1,0 +1,83 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+ex:AssetCategory a owl:Class ;
+    rdfs:label "Category"@en ;
+    rdfs:comment "Represents all possible categories of app assets."@en ;
+    owl:oneOf ( 
+        "INDIVIDUAL_APP"^^xsd:string
+        "THRMATIC_GROUP"^^xsd:string
+    ) .
+
+
+apps:assetCategory a owl:ObjectProperty ;
+    rdfs:range apps:AssetCategory ;
+    rdfs:label "assetCategory"@en ;
+    rdfs:comment "Indicates the type of asset."@en .
+
+
+
+
+ex:ThematicGroup a owl:Class ;
+    rdfs:label "Category"@en ;
+    rdfs:comment "Represents all possible categories of apps."@en ;
+    owl:oneOf ( 
+        "NULL"^^xsd:string
+        "COMMUNICATION"^^xsd:string
+        "HEALTH_AND_FITNESS"^^xsd:string
+        "ENTERTAINMENT"^^xsd:string
+        "SPORTS"^^xsd:string
+        "BUSINESS"^^xsd:string
+        "EDUCATION"^^xsd:string
+        "TRAVEL_AND_LOCAL"^^xsd:string
+        "SHOPPING"^^xsd:string
+        "FINANCE"^^xsd:string
+        "EVENTS"^^xsd:string
+        "ART_AND_DESIGN"^^xsd:string
+        "COMICS"^^xsd:string
+        "AUTO_AND_VEHICLES"^^xsd:string
+        "DATING"^^xsd:string
+        "GAME_CASUAL"^^xsd:string
+        "TOOLS"^^xsd:string
+        "BOOKS_AND_REFERENCE"^^xsd:string
+        "GAME_ACTION"^^xsd:string
+        "GAME_PUZZLE"^^xsd:string
+        "GAME_SIMULATION"^^xsd:string
+        "FOOD_AND_DRINK"^^xsd:string
+        "LIFESTYLE"^^xsd:string
+        "BEAUTY"^^xsd:string
+        "SOCIAL"^^xsd:string
+        "PHOTOGRAPHY"^^xsd:string
+        "PRODUCTIVITY"^^xsd:string
+        "NEWS_AND_MAGAZINES"^^xsd:string
+        "MUSIC_AND_AUDIO"^^xsd:string
+        "GAME_CARD"^^xsd:string
+        "MEDICAL"^^xsd:string
+        "LIBRARIES_AND_DEMO"^^xsd:string
+        "GAME_ADVENTURE"^^xsd:string
+        "PERSONALIZATION"^^xsd:string
+        "HOUSE_AND_HOME"^^xsd:string
+        "GAME_ROLE_PLAYING"^^xsd:string
+        "MAPS_AND_NAVIGATION"^^xsd:string
+        "GAME_ARCADE"^^xsd:string
+        "GAME_TRIVIA"^^xsd:string
+        "WEATHER"^^xsd:string
+        "GAME_STRATEGY"^^xsd:string
+        "GAME_RACING"^^xsd:string
+        "GAME_BOARD"^^xsd:string
+        "GAME_WORD"^^xsd:string
+        "GAME_CASINO"^^xsd:string
+        "VIDEO_PLAYERS"^^xsd:string
+        "GAME_MUSIC"^^xsd:string
+        "GAME_SPORTS"^^xsd:string
+        "GAME_EDUCATIONAL"^^xsd:string
+        "PARENTING"^^xsd:string
+    ) .
+
+apps:thematicGroupName a owl:ObjectProperty ;
+    rdfs:range apps:ThematicGroup ;
+    rdfs:label "thematicGroupName"@en ;
+    rdfs:comment "Indicates the name of the thematic group of an App."@en .

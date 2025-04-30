@@ -1,0 +1,8 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+
+apps:Scorable a owl:Class ;
+    rdfs:label "Scorable"@en ;    
+    rdfs:comment "Represents entities with a score."@en .

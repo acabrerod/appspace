@@ -1,0 +1,45 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+apps:App a owl:Class ;
+    rdfs:subClassOf apps:Scorable ;
+    rdfs:label "App"@en ;    
+    rdfs:comment "Represents a mobile application."@en ;
+    owl:hasKey ( apps:hash ) .
+
+
+# Datatype properties
+apps:hash a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:string .
+
+apps:package a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:string .
+
+apps:category a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:string .
+
+apps:versionCode a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:integer .
+
+apps:versionName a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:string .
+
+apps:minSDKversion a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:integer .
+
+apps:targetSDKversion a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:integer .
+
+apps:maxSDKversion a owl:DatatypeProperty ;
+    rdfs:domain apps:App ;
+    rdfs:range xsd:integer .

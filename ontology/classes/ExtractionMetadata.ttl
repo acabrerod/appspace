@@ -1,0 +1,23 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+apps:ExtractionMetadata a owl:Class ;
+    rdfs:label "Extraction Metadata"@en ;
+    rdfs:comment "Represents the extraction information of a mobile application."@en .
+
+
+# Datatype properties
+apps:extractionSource a owl:DatatypeProperty ;
+    rdfs:domain apps:ExtractionMetadata ;
+    rdfs:range xsd:string .
+
+apps:extractionMethod a owl:DatatypeProperty ;
+    rdfs:domain apps:ExtractionMetadata ;
+    rdfs:range xsd:string .
+
+apps:extractionTimestamp a owl:DatatypeProperty ;
+    rdfs:domain apps:ExtractionMetadata ;
+    rdfs:range xsd:dateTime .

@@ -1,0 +1,26 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+apps:Permission a owl:Class ;
+    rdfs:subClassOf apps:Scorable ;
+    rdfs:subClassOf apps:Definable ;
+    rdfs:label "Permission"@en ;
+    rdfs:comment "Represents a permission in a smartphone enviroment."@en ;
+    owl:hasKey ( apps:permissionName ) .
+
+
+# Datatype properties
+apps:permissionName a owl:DatatypeProperty ;
+    rdfs:domain apps:Permission ;
+    rdfs:range xsd:string .
+
+apps:protectionLevel a owl:DatatypeProperty ;
+    rdfs:domain apps:Permission ;
+    rdfs:range xsd:string .
+
+apps:addedPermissionInAPILevel a owl:DatatypeProperty ;
+    rdfs:domain apps:Permission ;
+    rdfs:range xsd:string .

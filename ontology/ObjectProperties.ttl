@@ -1,0 +1,57 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+
+apps:has a owl:ObjectProperty ;
+    rdfs:label "has"@en ;
+    rdfs:comment "Generic property indicating possession."@en .
+
+apps:hasScore a owl:ObjectProperty ;
+    rdfs:subPropertyOf apps:has ;
+    rdfs:domain apps:Scorable ;
+    rdfs:range apps:Score ;
+    rdfs:label "hasScore"@en ;
+    rdfs:comment "Indicates the score of a scorable entity."@en .
+
+apps:hasExtractionMetadata a owl:ObjectProperty ;
+    rdfs:subPropertyOf apps:has ;
+    rdfs:domain apps:App ;
+    rdfs:range apps:ExtractionMetadata ;
+    rdfs:label "hasExtractionMetadata"@en ;
+    rdfs:comment "Indicates the context for obtaining information from an App."@en .
+
+
+
+apps:defines a owl:ObjectProperty ;
+    rdfs:label "defines"@en ;
+    rdfs:comment "Generic property indicating definition."@en .
+
+apps:appDefines a owl:ObjectProperty ;
+    rdfs:subPropertyOf apps:defines ;
+    rdfs:domain apps:App ;
+    rdfs:range apps:Definable ;
+    rdfs:label "appDefines"@en ;
+    rdfs:comment "Indicates that an App defines a definable entity."@en .
+
+
+
+apps:uses a owl:ObjectProperty ;
+    rdfs:label "uses"@en ;
+    rdfs:comment "Generic property indicating use."@en .
+
+apps:usesScoringSystem a owl:ObjectProperty ;
+    rdfs:subPropertyOf apps:uses ;
+    rdfs:domain apps:Score ;
+    rdfs:range apps:ScoringSystem ;
+    rdfs:label "usesScoringSystem"@en ;
+    rdfs:comment "Indicates the methodology used to produce a score."@en .
+
+apps:usesPermission a owl:ObjectProperty ;
+    rdfs:subPropertyOf apps:uses ;
+    rdfs:domain apps:App ;
+    rdfs:range apps:Permission ;
+    rdfs:label "usesPermission"@en ;
+    rdfs:comment "Indicates that an App uses a Permission."@en .

@@ -1,0 +1,24 @@
+@prefix apps: <https://w3id.org/apppi/v0.3/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+
+apps:ScoringSystem a owl:Class ;
+    rdfs:label "Scoring System"@en ;
+    rdfs:comment "Represents a methodology for calculating a score."@en ;
+    owl:hasKey ( apps:scoringSystemName ) .
+
+
+# Datatype properties
+apps:scoringSystemName a owl:DatatypeProperty ;
+    rdfs:domain apps:ScoringSystem ;
+    rdfs:range xsd:string .
+
+apps:scoringSystemSource a owl:DatatypeProperty ;
+    rdfs:domain apps:ScoringSystem ;
+    rdfs:range xsd:string .
+
+apps:scoringSystemTimestamp a owl:DatatypeProperty ;
+    rdfs:domain apps:ScoringSystem ;
+    rdfs:range xsd:dateTime .
