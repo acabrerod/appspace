@@ -1,0 +1,8 @@
+[
+    { "package": "net.universia.uva", "name": "UVa universia", "hash": "4e2d2f9383c46905bf2b67acd7921c7d9b2f663191f29a8c451fcfe5e66d20c5" },
+    { "package": "com.discord", "name": "Discord", "hash": "00006852e356353884f5a4ab213f3739240bb0a526162265f923e2477e2907fd" },
+    { "package": "com.google.android.apps.maps", "name": "Google Maps", "hash": "4689f5f10c129547f23b150dbec5b263130e348026b47eb9bc91f018459bd059" },
+    { "package": "com.disney.disneyplus", "name": "Disney+", "hash": "00008a2fa235a601658fc26cea0fa992dd5d056c0e9a83bdc6051d7e7d7772bf" },
+    { "package": "com.facebook.orca", "name": "Messenger", "hash": "004e6167563dc88ffe81d7fa01c3b21f6e78740f8169b585173237f908dd8ad3" },
+    { "package": "com.nice.main", "name": "com.nice.main", "hash": "25e56428b9043de8ff3834fad331a8bef6fe6be0aff13782e54fe75b159de6af" }
+]
