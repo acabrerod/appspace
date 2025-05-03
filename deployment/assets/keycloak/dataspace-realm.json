@@ -1798,7 +1798,7 @@
           "consentRequired": false,
           "config": {
             "introspection.token.claim": "true",
-            "included.custom.audience": "http://keycloak:8080/realms/dataspace",
+            "included.custom.audience": "http://192.168.68.120:8080/realms/dataspace",
             "userinfo.token.claim": "false",
             "id.token.claim": "false",
             "lightweight.claim": "false",
