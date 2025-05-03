@@ -46,10 +46,11 @@ public class AppDataSourceTest {
     @ValueSource(strings = {
         DISCORD_HASH, COM_NICE_MAIN_HASH, ZOOM_HASH
     })
-    public void createADSAndExecute(String hash) {
+    public void createADSAndExecute(String hash) throws InterruptedException {
         String url = APP_PIMD_URL + hash;
         var ads = new AppDataSource(factory, monitor, url, UUID.randomUUID().toString(), DATA_SOURCE_NAME);
         
+        Thread.sleep(2000);
         assertTrue(ads.openPartStream().succeeded());
         ads.close();
     }

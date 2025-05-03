@@ -61,10 +61,11 @@ public class AppDataSourceFactoryTest {
     @ValueSource(strings = {
         AppDataSourceTest.DISCORD_HASH, AppDataSourceTest.COM_NICE_MAIN_HASH, AppDataSourceTest.ZOOM_HASH
     })
-    public void validateMessageAndExecute(String hash) {
+    public void validateMessageAndExecute(String hash) throws InterruptedException {
         var message = createDataFlowStartMessage(hash);
         assertTrue(factory.validateRequest(message).succeeded());
 
+        Thread.sleep(2000);
         var ads = factory.createSource(message);
         assertTrue(ads.openPartStream().succeeded());
         ads.close();

@@ -9,6 +9,9 @@ jakarta-json = "2.1.3"
 parsson = "1.1.6"
 postgres = "42.7.3"
 restAssured = "5.5.1"
+okhttp = "4.12.0"
+json = "20210307"
+junit = "5.12.2"
 
 [libraries]
 # upstream EDC dependencies
@@ -100,6 +103,19 @@ edc-bom-identityhub = { module = "org.eclipse.edc:identityhub-bom", version.ref 
 edc-bom-identityhub-sql = { module = "org.eclipse.edc:identityhub-feature-sql-bom", version.ref = "edc" }
 edc-bom-issuerservice = { module = "org.eclipse.edc:issuerservice-bom", version.ref = "edc" }
 edc-bom-issuerservice-sql = { module = "org.eclipse.edc:issuerservice-feature-sql-bom", version.ref = "edc" }
+
+# Warehouse extension
+edc-spi-core = { module = "org.eclipse.edc:core-spi", version.ref = "edc" }
+edc-http-spi = { module = "org.eclipse.edc:http-spi", version.ref = "edc" }
+edc-dataplane-spi = { module = "org.eclipse.edc:data-plane-spi", version.ref = "edc" }
+edc-dataplane-http = { module = "org.eclipse.edc:data-plane-http", version.ref = "edc" }
+edc-http-lib = { module = "org.eclipse.edc:http-lib", version.ref = "edc" }
+edc-monitor-jdk-logger = { module = "org.eclipse.edc:monitor-jdk-logger", version.ref = "edc" }
+
+okhttp = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp" }
+json = { module = "org.json:json", version.ref = "json" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
+
 
 [bundles]
 connector = ["edc-boot", "edc-core-connector", "edc-core-api", "edc-ext-http", "edc-api-observability", "edc-ext-jsonld", "edc-core-token"]

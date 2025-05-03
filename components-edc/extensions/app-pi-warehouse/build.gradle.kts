@@ -4,18 +4,18 @@ plugins {
 
 dependencies {
     implementation(project(":spi:app-pi-data-plane"))
-    implementation("org.eclipse.edc:core-spi:0.3.0")
-    implementation("org.eclipse.edc:http-spi:0.11.1")
-    implementation("org.eclipse.edc:data-plane-spi:0.11.1")
-    implementation("org.eclipse.edc:data-plane-http:0.11.1")
-    implementation("org.eclipse.edc:http-lib:0.11.1")
+    implementation(libs.edc.spi.core)
+    implementation(libs.edc.http.spi)
+    implementation(libs.edc.dataplane.spi)
+    implementation(libs.edc.dataplane.http)
+    implementation(libs.edc.http.lib)
 
-    implementation("com.squareup.okhttp3:okhttp:4.12.0")
-    implementation("org.json:json:20210307")
+    implementation(libs.okhttp)
+    implementation(libs.json)
 
 
-    testImplementation("org.junit.jupiter:junit-jupiter:5.12.2")
-    testImplementation("org.eclipse.edc:monitor-jdk-logger:0.11.1")
+    testImplementation(libs.junit.jupiter)
+    testImplementation(libs.edc.monitor.jdk.logger)
 }
 
 tasks.test {

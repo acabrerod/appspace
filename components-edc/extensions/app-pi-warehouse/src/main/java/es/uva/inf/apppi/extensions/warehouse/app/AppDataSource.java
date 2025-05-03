@@ -111,7 +111,7 @@ public class AppDataSource implements DataSource {
 
         // ADD CONTEXT
         JSONObject context = new JSONObject();
-        context.put("@vocab", "https://w3id.org/appspace/v0.2/");
+        context.put("@vocab", "https://w3id.org/apppi/v0.3/");
         app.put("@context", context);
 
         // PARSE SCORES, USED AND DECLARED PERMISSIONS, AND DECLARED PERMISSION GROUPS

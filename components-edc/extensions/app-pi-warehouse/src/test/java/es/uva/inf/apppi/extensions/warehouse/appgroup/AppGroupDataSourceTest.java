@@ -47,7 +47,7 @@ public class AppGroupDataSourceTest {
     }
 
     @Test
-    public void createADSAndExecuteWithWrongHash() {
+    public void createADSAndExecuteWithWrongHash() throws InterruptedException {
         String category = "TRIAL";
         String[] hashes = {
             "00006852e356353884f5a4ab213f3739240bb0a526162265f923e2477e2907fd", 
@@ -56,6 +56,7 @@ public class AppGroupDataSourceTest {
         };
         var agds = new AppGroupDataSource(factory, monitor, category, hashes, DATA_SOURCE_NAME);
         
+        Thread.sleep(2000);
         var result = agds.openPartStream();
         assertTrue(result.failed());
         assertEquals(GENERAL_ERROR, result.reason());
