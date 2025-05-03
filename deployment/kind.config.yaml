@@ -35,9 +35,9 @@ nodes:
       - containerPort: 443
         hostPort: 443
         protocol: TCP
-      - containerPort: 30193  # provider connector management
-        hostPort: 19193
-        protocol: TCP
-      - containerPort: 30195  # provider connector catalog
-        hostPort: 19195
-        protocol: TCP
+      # - containerPort: 30193  # provider connector management
+      #   hostPort: 19193
+      #   protocol: TCP
+      # - containerPort: 30195  # provider connector catalog
+      #   hostPort: 19195
+      #   protocol: TCP
