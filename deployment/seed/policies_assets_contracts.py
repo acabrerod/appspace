@@ -6,7 +6,7 @@ import json
 ### DEFINITIONS ###
 ###################
 
-HOST_IP = "192.168.68.120"
+HOST_IP = "localhost"
 
 POLICIES_URL = f"http://{HOST_IP}/provider-qna/cp/api/management/v3/policydefinitions"
 ASSETS_URL = f"http://{HOST_IP}/provider-qna/cp/api/management/v3/assets"
@@ -47,7 +47,7 @@ create_asset_body = {
       "@vocab": "https://w3id.org/edc/v0.0.1/ns/",
       "edc": "https://w3id.org/edc/v0.0.1/ns/",
       "dct": "https://purl.org/dc/terms/",
-      "apps": "https://w3id.org/appspace/v0.2/"
+      "apps": "https://w3id.org/apppi/v0.3/"
   },
   "@id": "-------------",
   "@type": "edc:Asset",
@@ -110,7 +110,7 @@ for app in APPS:
 
     create_asset_body["@id"] = f"app.{package}"
     create_asset_body["properties"] = {
-        "dct:type": { "@id": "https://w3id.org/appspace/v0.2/App" },
+        "dct:type": { "@id": "https://w3id.org/apppi/v0.3/App" },
         "name": f"{name} Privacy Metadata",
         "description": f"Privacy metadata about the {name} android app",
         "description@es": f"Metadatos de privacidad de la app de android {name}",
@@ -132,7 +132,7 @@ for group in APP_GROUPS:
 
     create_asset_body["@id"] = f"app.group.{category.lower()}"
     create_asset_body["properties"] = {
-        "dct:type": { "@id": "https://w3id.org/appspace/v0.2/App", "@container": "@list" },
+        "dct:type": { "@id": "https://w3id.org/apppi/v0.3/App", "@container": "@list" },
         "name": f"{category.capitalize()} Apps Privacy Metadata",
         "description": f"Privacy metadata about {category.lower()} android apps",
         "description@es": f"Metadatos de privacidad de aplicaciones de {categoria}",

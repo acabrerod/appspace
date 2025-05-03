@@ -17,7 +17,7 @@ PROVIDER_CONTROLPLANE_SERVICE_URL = "http://provider-qna-controlplane:8082"
 PROVIDER_IDENTITYHUB_URL = "http://provider-identityhub:7082"
 
 
-HOST_IP = "192.168.68.120"
+HOST_IP = "localhost"
 CONSUMER_URL = f"http://{HOST_IP}/consumer/cs/api/identity/v1alpha/participants/"
 PROVIDER_URL = f"http://{HOST_IP}/provider/cs/api/identity/v1alpha/participants/"
 
