@@ -169,7 +169,7 @@ for group in APP_GROUPS:
         "apps:assetCategory": "THEMATIC_GROUP",
         "apps:thematicGroupName": category,
         "dct:format": "application/ld+json",
-        "http://www.w3.org/ns/dcat#keyword": f"app, {name}, android, privacy, permission"
+        "http://www.w3.org/ns/dcat#keyword": f"app, {category.lower()}, android, privacy, permission"
     }
     create_asset_body["dataAddress"] = {
         "@type": "edc:DataAddress",
